@@ -2,8 +2,7 @@
 
 namespace Pbo\Marketplace;
 
-class Produk {
-
+trait Produk {
     //property
     private string $kode;
     private string $nama;
@@ -15,6 +14,7 @@ class Produk {
     public function __construct() {
 
     }
+    
     //setter
     public function setKode($kode) {
         $this->kode = $kode;
